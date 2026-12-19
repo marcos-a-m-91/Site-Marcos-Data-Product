@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KXNS2HLN');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Engenharia de prompts: como transformar uma pergunta em uma boa instrução | Marcos Aurélio</title>
+  <meta name="description" content="Aprenda a estruturar prompts com contexto, papel e expectativa, refinar o pedido após a primeira resposta e avaliar com senso crítico o que a IA devolve." />
+  <link rel="canonical" href="https://marcosdataproduct.com/blog/engenharia-de-prompts-como-transformar-uma-pergunta-em-uma-boa-instrucao" />
+
+  <!-- OpenGraph / Social -->
+  <meta property="og:site_name" content="Marcos Data Product" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://marcosdataproduct.com/blog/engenharia-de-prompts-como-transformar-uma-pergunta-em-uma-boa-instrucao" />
+  <meta property="og:title" content="Engenharia de prompts: como transformar uma pergunta em uma boa instrução | Marcos Aurélio" />
+  <meta property="og:description" content="Aprenda a estruturar prompts com contexto, papel e expectativa, refinar o pedido após a primeira resposta e avaliar com senso crítico o que a IA devolve." />
+  <meta property="og:image" content="https://marcosdataproduct.com/assets/img/blog/capa-engenharia-de-prompts-como-transformar-uma-pergunta-em-uma-boa-instrucao_1797691275.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+
+
+  <!-- Scripts -->
+  <script defer src="/assets/vendor/lucide_latest_2eebd0ebe8c2.js"></script>
+  <script defer src="/assets/js/main.js"></script>
+
+  <!-- Dados Estruturados JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Engenharia de prompts: como transformar uma pergunta em uma boa instrução",
+      "description": "Aprenda a estruturar prompts com contexto, papel e expectativa, refinar o pedido após a primeira resposta e avaliar com senso crítico o que a IA devolve.",
+      "url": "https://marcosdataproduct.com/blog/engenharia-de-prompts-como-transformar-uma-pergunta-em-uma-boa-instrucao",
+      "image": "https://marcosdataproduct.com/assets/img/blog/capa-engenharia-de-prompts-como-transformar-uma-pergunta-em-uma-boa-instrucao_1797691275.png",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@type": "Person",
+        "name": "Marcos Aurélio",
+        "url": "https://marcosdataproduct.com/sobre",
+        "sameAs": [
+          "https://www.linkedin.com/in/marcos-a-m-m",
+          "https://github.com/marcos-a-m-91"
+        ]
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Marcos Aurélio",
+        "url": "https://marcosdataproduct.com"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://marcosdataproduct.com/blog/engenharia-de-prompts-como-transformar-uma-pergunta-em-uma-boa-instrucao"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://marcosdataproduct.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://marcosdataproduct.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Engenharia de prompts: como transformar uma pergunta em uma boa instrução",
+          "item": "https://marcosdataproduct.com/blog/engenharia-de-prompts-como-transformar-uma-pergunta-em-uma-boa-instrucao"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <style>
+    #reading-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #11376e, #1f6feb);
+      width: 0%;
+      z-index: 9999;
+      transition: width 0.1s ease-out;
+    }
+    .nav-item-active {
+      color: #11376e !important;
+      font-weight: 600;
+      position: relative;
+    }
+    .nav-item-active::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: #11376e;
+      border-radius: 9999px;
+    }
+    .article-prose {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1f2328;
+      font-size: 1.075rem;
+      line-height: 1.8;
+    }
+    .article-prose h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      color: #1f2328;
+      letter-spacing: -0.02em;
+    }
+    .article-prose h3 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      color: #1f2328;
+      letter-spacing: -0.01em;
+    }
+    .article-prose p {
+      margin-bottom: 1.4rem;
+      color: #24292f;
+    }
+    .article-prose ul, .article-prose ol {
+      margin-bottom: 1.4rem;
+      padding-left: 1.5rem;
+    }
+    .article-prose li {
+      margin-bottom: 0.5rem;
+    }
+    .article-prose blockquote {
+      border-left: 4px solid #d0d7de;
+      padding-left: 1rem;
+      font-style: italic;
+      color: #57606a;
+      margin: 1.5rem 0;
+    }
+    .primer-table th, .primer-table td {
+      padding: 10px 14px;
+      border: 1px solid #d0d7de;
+    }
+    .primer-table th {
+      background: #f6f8fa;
+      font-weight: 600;
+      color: #1f2328;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f8fafc] text-[#1f2328] antialiased selection:bg-[#11376e] selection:text-white">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KXNS2HLN"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <div id="reading-bar"></div>
+
+  <!-- Header / Navbar -->
+  <header id="navbar"
+    class="sticky top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#d0d7de] px-5 sm:px-8 py-3.5 transition-all">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="/" class="flex items-center group" aria-label="Marcos Data Product">
+        <img src="/assets/img/logo-clara.webp" alt="Marcos Data Product Logo"
+          class="h-8 sm:h-9 w-auto object-contain transition-opacity group-hover:opacity-90" width="180" height="40" />
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-[#656d76]" aria-label="Navegação Principal">
+        <a href="/" class="hover:text-[#11376e] font-medium transition-colors">Home</a>
+        <a href="/blog" class="nav-item-active">Blog</a>
+        <a href="/projetos" class="hover:text-[#11376e] font-medium transition-colors">Projetos</a>
+        <a href="/biblioteca" class="hover:text-[#11376e] font-medium transition-colors">Biblioteca</a>
+        <a href="/sobre" class="hover:text-[#11376e] font-medium transition-colors">Sobre</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="search-modal-trigger"
+          class="p-2 rounded-full text-[#656d76] hover:text-[#11376e] hover:bg-[#f6f8fa] transition-colors cursor-pointer"
+          aria-label="Buscar no site" title="Buscar (Ctrl+K)">
+          <i data-lucide="search" class="w-4 h-4 sm:w-4.5 sm:h-4.5"></i>
+        </button>
+        <button class="md:hidden p-2 rounded-lg text-[#656d76] hover:text-[#11376e] hover:bg-[#f6f8fa] cursor-pointer"
+          id="mobile-btn" aria-label="Abrir Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="absolute top-5 right-5 p-2.5 rounded-xl bg-slate-100 text-[#656d76] hover:text-[#11376e]"
+      id="mobile-close" aria-label="Fechar menu">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <a href="/" class="flex items-center mb-8 px-2 py-1" aria-label="Marcos Data Product">
+      <img src="/assets/img/logo-clara.webp" alt="Marcos Data Product" class="h-8 w-auto object-contain" width="180" height="40" />
+    </a>
+    <div class="flex flex-col gap-2">
+      <a href="/" class="mobile-link">Home</a>
+      <a href="/blog" class="mobile-link active font-semibold text-[#11376e]">Blog</a>
+      <a href="/projetos" class="mobile-link">Projetos</a>
+      <a href="/biblioteca" class="mobile-link">Biblioteca</a>
+      <a href="/sobre" class="mobile-link">Sobre</a>
+    </div>
+  </div>
+
+  <!-- Header do Post -->
+  <main class="relative z-10 pt-8 sm:pt-12 pb-20 px-5 sm:px-8">
+    <div class="max-w-4xl mx-auto">
+      
+      <!-- Breadcrumb -->
+      <nav class="flex items-center gap-2 text-xs text-[#656d76] mb-8" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-[#11376e] transition-colors">Home</a>
+        <span>/</span>
+        <a href="/blog" class="hover:text-[#11376e] transition-colors">Blog</a>
+        <span>/</span>
+        <span class="text-[#1f2328] font-medium truncate max-w-xs">Inteligência Artificial</span>
+      </nav>
+
+      <!-- Category badge & Read info -->
+      <div class="flex flex-wrap items-center gap-3 mb-5">
+        <span class="badge badge-blue text-xs">Inteligência Artificial</span>
+        <span class="text-xs text-[#656d76] flex items-center gap-1.5">
+          <i data-lucide="calendar" class="w-3.5 h-3.5"></i> 16 de Dezembro de 2026
+        </span>
+        <span class="text-[#d0d7de]">•</span>
+        <span class="text-xs text-[#656d76] flex items-center gap-1.5">
+          <i data-lucide="clock" class="w-3.5 h-3.5"></i> 4 min de leitura
+        </span>
+      </div>
+
+      <!-- Main Title -->
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-[#1f2328] tracking-tight leading-[1.18] mb-6">
+        Engenharia de prompts: como transformar uma pergunta em uma boa instrução
+      </h1>
+
+      <!-- Excerpt -->
+      <p class="text-lg sm:text-xl text-[#57606a] leading-relaxed mb-8">
+        Aprenda a estruturar prompts com contexto, papel e expectativa, refinar o pedido após a primeira resposta e avaliar com senso crítico o que a IA devolve.
+      </p>
+
+      <!-- Author Chip -->
+      <div class="flex items-center justify-between py-4 border-y border-[#d0d7de] mb-10">
+        <div class="flex items-center gap-3">
+          <img src="/assets/img/minha-imagem-notion.webp" alt="Marcos Aurélio" class="w-12 h-12 rounded-full object-cover border border-[#d0d7de] bg-[#f6f8fa]" width="48" height="48" loading="lazy" decoding="async" />
+          <div>
+            <span class="font-bold text-sm text-[#1f2328] block">Marcos Aurélio</span>
+            <span class="text-xs text-[#656d76]">Senior Business Analytics &bull; Autor</span>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <!-- Grid com Artigo e Sidebar -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <article class="lg:col-span-8 article-prose">
+          <p>Uma ferramenta de inteligência artificial pode produzir uma resposta bem escrita e, ainda assim, não resolver o que você precisava. Muitas vezes, a dificuldade não está apenas na capacidade do modelo, mas na distância entre o que a pessoa tem em mente e o que conseguiu explicar na instrução.</p>
+<p>No ensino médio, lembro de uma professora que dizia que a pergunta é mais importante do que a resposta. No uso da IA generativa, essa ideia ganhou uma aplicação bastante prática.</p>
+<h2 id="o-que-e-engenharia-de-prompts">O que é engenharia de prompts?</h2>
+<p>Engenharia de prompts é o processo de formular e aperfeiçoar instruções para orientar um modelo de IA na execução de uma tarefa.</p>
+<p>Um prompt não é apenas uma pergunta. Ele pode informar o contexto, delimitar o problema, indicar o papel ou perspectiva desejada e especificar como a resposta deve ser apresentada.</p>
+<p>Isso não significa que exista uma fórmula capaz de garantir uma resposta correta. Uma instrução mais clara tende a reduzir ambiguidades e aumentar a utilidade do resultado, mas o modelo ainda pode interpretar mal o pedido ou produzir informações incorretas.</p>
+<h2 id="tres-elementos-para-estruturar-uma-instrucao">Três elementos para estruturar uma instrução</h2>
+<p>Há vários tipos de estrutura de prompt que podemos seguir, vou colocar aqui uma estrutura simples, que eu utilizo muito. Ela tem apenas três componentes: contexto, papel e expectativa.</p>
+<h3 id="1-contexto-explique-a-situacao">1. Contexto: explique a situação</h3>
+<p>O contexto apresenta o cenário em que a resposta será utilizada. Inclua informações como objetivo, público, canal, dados disponíveis e restrições relevantes.</p>
+<p>Exemplo:</p>
+<p>“Preciso preparar um relatório para a reunião semanal do time de Growth. O material será apresentado a profissionais que acompanham aquisição e retenção.”</p>
+<p>Sem esse contexto, a ferramenta pode produzir um relatório genérico, sem considerar a finalidade ou o público.</p>
+<h3 id="2-papel-indique-a-perspectiva-desejada">2. Papel: indique a perspectiva desejada</h3>
+<p>O papel orienta a perspectiva e o tipo de conhecimento que devem aparecer na resposta. Pode ser útil pedir uma abordagem de analista de dados, gerente de produto ou profissional de marketing.</p>
+<p>Exemplo:</p>
+<p>“Analise o problema pela perspectiva de um analista de dados sênior com experiência em Growth e marketing digital.”</p>
+<p>O papel não transforma o modelo em um profissional real nem garante conhecimento especializado. Ele funciona como uma orientação de enquadramento, vocabulário e profundidade.</p>
+<h3 id="3-expectativa-defina-o-resultado">3. Expectativa: defina o resultado</h3>
+<p>A expectativa descreve o que você quer receber. Informe formato, extensão, tom, critérios e elementos que não podem faltar.</p>
+<p>Exemplo:</p>
+<p>“Organize os resultados em tópicos objetivos. Destaque aquisição, retenção, principais variações e possíveis próximos passos. Use linguagem clara e sinalize limitações dos dados.”</p>
+<p>Quanto mais explícito for o resultado esperado, mais fácil será avaliar se a resposta atende ao pedido.</p>
+<h2 id="montando-um-prompt-completo">Montando um prompt completo</h2>
+<p>Os três elementos podem ser combinados:</p>
+<p>“Preciso preparar um relatório para a reunião semanal do time de Growth, voltado a profissionais que acompanham aquisição e retenção. Analise o problema pela perspectiva de um analista de dados sênior com experiência em Growth. Organize os resultados em tópicos objetivos, destaque as principais variações e possíveis próximos passos. Diferencie fatos observados de hipóteses e não invente dados que não estejam no material fornecido.”</p>
+<p>Observe que o exemplo não pede apenas uma resposta. Ele define o contexto de uso, a perspectiva e os critérios de qualidade.</p>
+<h2 id="o-que-fazer-depois-da-primeira-resposta">O que fazer depois da primeira resposta</h2>
+<p>A engenharia de prompts não termina quando enviamos a instrução. O primeiro resultado pode revelar que faltou contexto, que o formato não ficou adequado ou que a análise precisa de mais profundidade.</p>
+<p>Nesse caso, refine o pedido:</p>
+<ul>
+<li>Se a resposta ficou genérica, forneça detalhes e exemplos.</li>
+<li>Se ficou longa, defina um limite e priorize os pontos essenciais.</li>
+<li>Se trouxe afirmações sem sustentação, peça que identifique as fontes ou separe o que é conhecido do que é inferência.</li>
+<li>Se não resolveu o problema, explique o que ficou faltando e peça uma nova versão.</li>
+</ul>
+<p>Também vale dividir tarefas complexas em etapas: primeiro organizar os dados, depois analisar os resultados e, por fim, construir a comunicação.</p>
+<h2 id="uma-boa-instrucao-melhora-o-processo-nao-substitui-o-julgamento">Uma boa instrução melhora o processo, não substitui o julgamento</h2>
+<p>Um prompt bem estruturado ajuda a ferramenta a compreender o que você precisa. Mas não corrige dados ruins, não garante que as referências sejam verdadeiras e não substitui a avaliação de quem conhece o contexto.</p>
+<p>A melhor forma de usar IA não é procurar uma frase mágica. É aprender a comunicar objetivos, restrições e critérios com clareza — e avaliar criticamente o que volta.</p>
+<p><strong>A qualidade da resposta começa na qualidade da instrução, mas depende também da qualidade da revisão.</strong></p>
+
+          <div class="mt-12 pt-6 border-t border-[#d0d7de] flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Engenharia de prompts</span> <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#IA generativa</span> <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Prompts</span> <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Growth</span> <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Análise de dados</span> <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Pensamento crítico</span> 
+          </div>
+        </article>
+
+        <aside class="hidden lg:block lg:col-span-4">
+          
+          <div class="p-5 rounded-2xl bg-white border border-[#d0d7de] text-center shadow-xs">
+            <h3 class="font-bold text-sm text-[#1f2328] mb-1">Marcos Aurélio</h3>
+            <p class="text-xs text-[#656d76] mb-4 leading-relaxed">
+              Compartilho análises e reflexões sobre dados, analytics, produtos e inteligência artificial.
+            </p>
+            <a href="https://www.linkedin.com/in/marcos-a-m-m" target="_blank" rel="noopener noreferrer" class="btn-tactile inline-flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-[#11376e] text-white text-xs font-semibold hover:bg-[#184a91] transition-all">
+              <i data-lucide="linkedin" class="w-4 h-4"></i> Me acompanhe no LinkedIn
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Artigos Relacionados -->
+      
+      <section class="mt-20 pt-12 border-t border-[#d0d7de]">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-xl font-bold text-[#1f2328]">Artigos Relacionados</h2>
+          <a href="/blog" class="text-xs font-semibold text-[#11376e] hover:underline flex items-center gap-1">
+            Ver todos <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+        <a href="/blog/efeito-dunning-kruger-confianca-e-competencia" class="glass rounded-2xl p-5 border border-[#d0d7de] hover:border-[#11376e]/50 hover:shadow-md transition-all group flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <span class="badge badge-purple text-[11px]">Comportamento e decisão</span>
+              <span class="text-xs text-[#656d76]">4 min</span>
+            </div>
+            <h3 class="text-base font-bold text-[#1f2328] group-hover:text-[#11376e] transition-colors line-clamp-2 mb-2 leading-snug">
+              Efeito Dunning-Kruger: confiança não é o mesmo que competência
+            </h3>
+            <p class="text-xs text-[#656d76] line-clamp-2 leading-relaxed">
+              O quanto sabemos e o quanto acreditamos saber nem sempre caminham juntos. Entenda o efeito Dunning-Kruger, os limites da curva popular e como calibrar a confiança.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-[#11376e] inline-flex items-center gap-1 mt-4">
+            Ler artigo <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+          </span>
+        </a>
+        
+        <a href="/blog/media-mediana-e-moda-por-que-a-media-nem-sempre-conta-a-historia-toda" class="glass rounded-2xl p-5 border border-[#d0d7de] hover:border-[#11376e]/50 hover:shadow-md transition-all group flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <span class="badge badge-blue text-[11px]">Business Analytics</span>
+              <span class="text-xs text-[#656d76]">8 min</span>
+            </div>
+            <h3 class="text-base font-bold text-[#1f2328] group-hover:text-[#11376e] transition-colors line-clamp-2 mb-2 leading-snug">
+              Média, mediana e moda: por que a média nem sempre conta a história toda?
+            </h3>
+            <p class="text-xs text-[#656d76] line-clamp-2 leading-relaxed">
+              Uma nota 5,0 é sempre melhor que uma 4,8? Entenda como média, mediana e moda ajudam a interpretar dados e tomar decisões melhores.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-[#11376e] inline-flex items-center gap-1 mt-4">
+            Ler artigo <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+          </span>
+        </a>
+        
+        </div>
+      </section>
+      
+
+    </div>
+  </main>
+
+  <!-- Footer Institucional -->
+  <footer class="bg-[#0b1e3a] text-white py-12 px-5 sm:px-8 border-t border-[#1e293b]">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <a href="/" class="flex items-center group" aria-label="Marcos Data Product">
+        <img src="/assets/img/logo-escura.webp" alt="Marcos Data Product" class="h-8 w-auto object-contain transition-opacity group-hover:opacity-90" width="180" height="40" />
+      </a>
+      <div class="flex items-center gap-6 text-sm text-[#94a3b8]">
+        <a href="/" class="hover:text-white transition-colors">Home</a>
+        <a href="/blog" class="hover:text-white transition-colors">Blog</a>
+        <a href="/projetos" class="hover:text-white transition-colors">Projetos</a>
+        <a href="/biblioteca" class="hover:text-white transition-colors">Biblioteca</a>
+        <a href="/sobre" class="hover:text-white transition-colors">Sobre</a>
+      </div>
+      <div class="flex items-center gap-3 text-[#94a3b8]">
+        <a href="https://www.linkedin.com/in/marcos-a-m-m" target="_blank" rel="noopener noreferrer" class="p-2 hover:text-white transition-colors" aria-label="LinkedIn">
+          <i data-lucide="linkedin" class="w-5 h-5"></i>
+        </a>
+        <a href="https://www.instagram.com/marcos.dataproduct/" target="_blank" rel="noopener noreferrer" class="p-2 hover:text-white transition-colors" aria-label="Instagram">
+          <i data-lucide="instagram" class="w-5 h-5"></i>
+        </a>
+        <a href="https://github.com/marcos-a-m-91" target="_blank" rel="noopener noreferrer" class="p-2 hover:text-white transition-colors" aria-label="GitHub">
+          <i data-lucide="github" class="w-5 h-5"></i>
+        </a>
+        <a href="mailto:marcos.a.m@live.com" class="p-2 hover:text-white transition-colors" aria-label="E-mail">
+          <i data-lucide="mail" class="w-5 h-5"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div id="search-modal"
+    class="fixed inset-0 z-[100] bg-black/50 backdrop-blur-sm hidden items-start justify-center p-4 sm:p-6 pt-20 transition-all opacity-0">
+    <div
+      class="bg-white rounded-2xl max-w-xl w-full border border-[#d0d7de] shadow-2xl overflow-hidden transform scale-95 transition-transform"
+      id="search-modal-container">
+      <div class="p-4 border-b border-[#d0d7de] flex items-center gap-3">
+        <i data-lucide="search" class="w-5 h-5 text-[#11376e]"></i>
+        <input type="text" id="site-search-input" placeholder="Buscar artigos, projetos, livros..."
+          class="w-full text-sm outline-none text-[#1f2328] placeholder-[#8c959f]" autofocus />
+        <button id="search-modal-close" class="p-1 rounded-lg text-[#656d76] hover:text-[#11376e] hover:bg-[#f6f8fa] cursor-pointer" aria-label="Fechar busca">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-4 max-h-[60vh] overflow-y-auto space-y-2" id="search-results">
+        <div class="text-[11px] font-bold text-[#656d76] uppercase tracking-wider mb-2">Sugestões de navegação</div>
+        <a href="/blog" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#f6f8fa] transition-colors group">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-[#11376e] text-white flex items-center justify-center text-xs"><i data-lucide="newspaper" class="w-3.5 h-3.5"></i></span>
+            <div>
+              <div class="text-xs font-semibold text-[#1f2328] group-hover:text-[#11376e]">Blog de Analytics e Dados</div>
+              <div class="text-[10px] text-[#656d76]">Artigos e análises técnicas</div>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-[#8c959f] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+        <a href="/projetos" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#f6f8fa] transition-colors group">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-[#11376e] text-white flex items-center justify-center text-xs"><i data-lucide="layers" class="w-3.5 h-3.5"></i></span>
+            <div>
+              <div class="text-xs font-semibold text-[#1f2328] group-hover:text-[#11376e]">Projetos e Casos Reais</div>
+              <div class="text-[10px] text-[#656d76]">Portfólio prático de soluções</div>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-[#8c959f] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+        <a href="/biblioteca" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#f6f8fa] transition-colors group">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-[#11376e] text-white flex items-center justify-center text-xs"><i data-lucide="book-open" class="w-3.5 h-3.5"></i></span>
+            <div>
+              <div class="text-xs font-semibold text-[#1f2328] group-hover:text-[#11376e]">Biblioteca Recomendada</div>
+              <div class="text-[10px] text-[#656d76]">Curadoria de livros e referências</div>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-[#8c959f] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+        <a href="/sobre" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#f6f8fa] transition-colors group">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-[#11376e] text-white flex items-center justify-center text-xs"><i data-lucide="user" class="w-3.5 h-3.5"></i></span>
+            <div>
+              <div class="text-xs font-semibold text-[#1f2328] group-hover:text-[#11376e]">Sobre Marcos Aurélio</div>
+              <div class="text-[10px] text-[#656d76]">Trajetória, experiências e stack</div>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-[#8c959f] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
