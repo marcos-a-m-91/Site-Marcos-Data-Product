@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KXNS2HLN');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Efeito Dunning-Kruger: confiança não é o mesmo que competência | Marcos Aurélio</title>
+  <meta name="description" content="O quanto sabemos e o quanto acreditamos saber nem sempre caminham juntos. Entenda o efeito Dunning-Kruger, os limites da curva popular e como calibrar..." />
+  <link rel="canonical" href="https://marcosdataproduct.com/blog/efeito-dunning-kruger-confianca-e-competencia" />
+
+  <!-- OpenGraph / Social -->
+  <meta property="og:site_name" content="Marcos Data Product" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://marcosdataproduct.com/blog/efeito-dunning-kruger-confianca-e-competencia" />
+  <meta property="og:title" content="Efeito Dunning-Kruger: confiança não é o mesmo que competência | Marcos Aurélio" />
+  <meta property="og:description" content="O quanto sabemos e o quanto acreditamos saber nem sempre caminham juntos. Entenda o efeito Dunning-Kruger, os limites da curva popular e como calibrar..." />
+  <meta property="og:image" content="https://marcosdataproduct.com/assets/img/blog/jornada_de_aprendizado_em_neon_1796692144.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+
+
+  <!-- Scripts -->
+  <script defer src="/assets/vendor/lucide_latest_2eebd0ebe8c2.js"></script>
+  <script defer src="/assets/js/main.js"></script>
+
+  <!-- Dados Estruturados JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Efeito Dunning-Kruger: confiança não é o mesmo que competência",
+      "description": "O quanto sabemos e o quanto acreditamos saber nem sempre caminham juntos. Entenda o efeito Dunning-Kruger, os limites da curva popular e como calibrar...",
+      "url": "https://marcosdataproduct.com/blog/efeito-dunning-kruger-confianca-e-competencia",
+      "image": "https://marcosdataproduct.com/assets/img/blog/jornada_de_aprendizado_em_neon_1796692144.png",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "author": {
+        "@type": "Person",
+        "name": "Marcos Aurélio",
+        "url": "https://marcosdataproduct.com/sobre",
+        "sameAs": [
+          "https://www.linkedin.com/in/marcos-a-m-m",
+          "https://github.com/marcos-a-m-91"
+        ]
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Marcos Aurélio",
+        "url": "https://marcosdataproduct.com"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://marcosdataproduct.com/blog/efeito-dunning-kruger-confianca-e-competencia"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://marcosdataproduct.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://marcosdataproduct.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Efeito Dunning-Kruger: confiança não é o mesmo que competência",
+          "item": "https://marcosdataproduct.com/blog/efeito-dunning-kruger-confianca-e-competencia"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <style>
+    #reading-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #11376e, #1f6feb);
+      width: 0%;
+      z-index: 9999;
+      transition: width 0.1s ease-out;
+    }
+    .nav-item-active {
+      color: #11376e !important;
+      font-weight: 600;
+      position: relative;
+    }
+    .nav-item-active::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: #11376e;
+      border-radius: 9999px;
+    }
+    .article-prose {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1f2328;
+      font-size: 1.075rem;
+      line-height: 1.8;
+    }
+    .article-prose h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      color: #1f2328;
+      letter-spacing: -0.02em;
+    }
+    .article-prose h3 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      color: #1f2328;
+      letter-spacing: -0.01em;
+    }
+    .article-prose p {
+      margin-bottom: 1.4rem;
+      color: #24292f;
+    }
+    .article-prose ul, .article-prose ol {
+      margin-bottom: 1.4rem;
+      padding-left: 1.5rem;
+    }
+    .article-prose li {
+      margin-bottom: 0.5rem;
+    }
+    .article-prose blockquote {
+      border-left: 4px solid #d0d7de;
+      padding-left: 1rem;
+      font-style: italic;
+      color: #57606a;
+      margin: 1.5rem 0;
+    }
+    .primer-table th, .primer-table td {
+      padding: 10px 14px;
+      border: 1px solid #d0d7de;
+    }
+    .primer-table th {
+      background: #f6f8fa;
+      font-weight: 600;
+      color: #1f2328;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f8fafc] text-[#1f2328] antialiased selection:bg-[#11376e] selection:text-white">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KXNS2HLN"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <div id="reading-bar"></div>
+
+  <!-- Header / Navbar -->
+  <header id="navbar"
+    class="sticky top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#d0d7de] px-5 sm:px-8 py-3.5 transition-all">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="/" class="flex items-center group" aria-label="Marcos Data Product">
+        <img src="/assets/img/logo-clara.webp" alt="Marcos Data Product Logo"
+          class="h-8 sm:h-9 w-auto object-contain transition-opacity group-hover:opacity-90" width="180" height="40" />
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-[#656d76]" aria-label="Navegação Principal">
+        <a href="/" class="hover:text-[#11376e] font-medium transition-colors">Home</a>
+        <a href="/blog" class="nav-item-active">Blog</a>
+        <a href="/projetos" class="hover:text-[#11376e] font-medium transition-colors">Projetos</a>
+        <a href="/biblioteca" class="hover:text-[#11376e] font-medium transition-colors">Biblioteca</a>
+        <a href="/sobre" class="hover:text-[#11376e] font-medium transition-colors">Sobre</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="search-modal-trigger"
+          class="p-2 rounded-full text-[#656d76] hover:text-[#11376e] hover:bg-[#f6f8fa] transition-colors cursor-pointer"
+          aria-label="Buscar no site" title="Buscar (Ctrl+K)">
+          <i data-lucide="search" class="w-4 h-4 sm:w-4.5 sm:h-4.5"></i>
+        </button>
+        <button class="md:hidden p-2 rounded-lg text-[#656d76] hover:text-[#11376e] hover:bg-[#f6f8fa] cursor-pointer"
+          id="mobile-btn" aria-label="Abrir Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="absolute top-5 right-5 p-2.5 rounded-xl bg-slate-100 text-[#656d76] hover:text-[#11376e]"
+      id="mobile-close" aria-label="Fechar menu">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <a href="/" class="flex items-center mb-8 px-2 py-1" aria-label="Marcos Data Product">
+      <img src="/assets/img/logo-clara.webp" alt="Marcos Data Product" class="h-8 w-auto object-contain" width="180" height="40" />
+    </a>
+    <div class="flex flex-col gap-2">
+      <a href="/" class="mobile-link">Home</a>
+      <a href="/blog" class="mobile-link active font-semibold text-[#11376e]">Blog</a>
+      <a href="/projetos" class="mobile-link">Projetos</a>
+      <a href="/biblioteca" class="mobile-link">Biblioteca</a>
+      <a href="/sobre" class="mobile-link">Sobre</a>
+    </div>
+  </div>
+
+  <!-- Header do Post -->
+  <main class="relative z-10 pt-8 sm:pt-12 pb-20 px-5 sm:px-8">
+    <div class="max-w-4xl mx-auto">
+      
+      <!-- Breadcrumb -->
+      <nav class="flex items-center gap-2 text-xs text-[#656d76] mb-8" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-[#11376e] transition-colors">Home</a>
+        <span>/</span>
+        <a href="/blog" class="hover:text-[#11376e] transition-colors">Blog</a>
+        <span>/</span>
+        <span class="text-[#1f2328] font-medium truncate max-w-xs">Comportamento e decisão</span>
+      </nav>
+
+      <!-- Category badge & Read info -->
+      <div class="flex flex-wrap items-center gap-3 mb-5">
+        <span class="badge badge-purple text-xs">Comportamento e decisão</span>
+        <span class="text-xs text-[#656d76] flex items-center gap-1.5">
+          <i data-lucide="calendar" class="w-3.5 h-3.5"></i> 8 de Dezembro de 2026
+        </span>
+        <span class="text-[#d0d7de]">•</span>
+        <span class="text-xs text-[#656d76] flex items-center gap-1.5">
+          <i data-lucide="clock" class="w-3.5 h-3.5"></i> 4 min de leitura
+        </span>
+      </div>
+
+      <!-- Main Title -->
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-[#1f2328] tracking-tight leading-[1.18] mb-6">
+        Efeito Dunning-Kruger: confiança não é o mesmo que competência
+      </h1>
+
+      <!-- Excerpt -->
+      <p class="text-lg sm:text-xl text-[#57606a] leading-relaxed mb-8">
+        O quanto sabemos e o quanto acreditamos saber nem sempre caminham juntos. Entenda o efeito Dunning-Kruger, os limites da curva popular e como calibrar a confiança.
+      </p>
+
+      <!-- Author Chip -->
+      <div class="flex items-center justify-between py-4 border-y border-[#d0d7de] mb-10">
+        <div class="flex items-center gap-3">
+          <img src="/assets/img/minha-imagem-notion.webp" alt="Marcos Aurélio" class="w-12 h-12 rounded-full object-cover border border-[#d0d7de] bg-[#f6f8fa]" width="48" height="48" loading="lazy" decoding="async" />
+          <div>
+            <span class="font-bold text-sm text-[#1f2328] block">Marcos Aurélio</span>
+            <span class="text-xs text-[#656d76]">Senior Business Analytics &bull; Autor</span>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <!-- Grid com Artigo e Sidebar -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <article class="lg:col-span-8 article-prose">
+          <p>Você provavelmente já encontrou alguém que fala com muita segurança sobre um assunto, mas demonstra pouco domínio quando precisa explicar os detalhes. Talvez também já tenha passado pela situação oposta: estudar bastante, conhecer as dificuldades de um tema e, mesmo assim, sentir que sabe pouco.</p>
+<p>Essas experiências ajudam a introduzir uma questão importante: <strong>o quanto sabemos e o quanto acreditamos saber nem sempre caminham juntos</strong>.</p>
+<h2 id="o-que-e-o-efeito-dunning-kruger">O que é o efeito Dunning-Kruger?</h2>
+<p>O efeito Dunning-Kruger foi descrito pelos pesquisadores David Dunning e Justin Kruger em um estudo sobre a relação entre competência e autoavaliação. A pesquisa investigou como pessoas com desempenho mais baixo em determinadas tarefas podiam superestimar sua capacidade, em parte porque lhes faltavam conhecimentos necessários para reconhecer os próprios erros.</p>
+<p>A ideia central não é que toda pessoa pouco experiente seja arrogante, nem que especialistas sempre duvidem de si. O ponto é que avaliar a própria competência também exige conhecimento — inclusive para identificar o que ainda não dominamos.</p>
+<h2 id="a-curva-popular-e-seus-limites">A curva popular e seus limites</h2>
+<p>Na internet, o efeito costuma aparecer em um gráfico com quatro momentos: um pico de confiança inicial, uma queda ao perceber a complexidade do tema, uma retomada gradual da confiança e um platô de domínio.</p>
+<p><img alt="Gráfico Dunning-Kruger.png" src="/assets/img/blog/artigo-efeito-dunning-kruger_grfico_dunning-kruger_1796691252_1.png" /></p>
+<p>Essa imagem é uma representação didática bastante difundida, mas não deve ser confundida com uma curva universal comprovada pelos pesquisadores. O estudo original não estabelece que todas as pessoas passem por essas quatro etapas, nem que a confiança siga exatamente esse formato.</p>
+<p>Ainda assim, a representação ajuda a discutir uma experiência comum no aprendizado: no começo, conhecemos pouco sobre o assunto e podemos não perceber a extensão do que falta aprender. À medida que avançamos, descobrimos novas nuances, exceções e dificuldades. A confiança pode diminuir antes de se tornar mais calibrada.</p>
+<h2 id="dois-riscos-no-trabalho">Dois riscos no trabalho</h2>
+<h3 id="confianca-sem-base-suficiente">Confiança sem base suficiente</h3>
+<p>Em ambientes profissionais, uma pessoa pode defender uma solução sem compreender suas premissas, limitações ou efeitos colaterais. Se a equipe confunde segurança na comunicação com domínio técnico, decisões frágeis podem ganhar espaço.</p>
+<p>O problema não é falar com confiança. É não reconhecer os limites do próprio conhecimento e não abrir espaço para questionamento.</p>
+<h3 id="inseguranca-apesar-da-experiencia">Insegurança apesar da experiência</h3>
+<p>No outro extremo, profissionais experientes podem sentir que não sabem o suficiente porque enxergam a complexidade do trabalho. Essa sensação pode se aproximar do que costuma ser chamado de síndrome do impostor: a percepção persistente de não ser tão competente quanto as evidências sugerem.</p>
+<h2 id="como-calibrar-confianca-e-competencia">Como calibrar confiança e competência</h2>
+<p>Algumas práticas ajudam tanto individualmente quanto nas equipes:</p>
+<ol>
+<li><strong>Busque feedback específico.</strong> Em vez de perguntar apenas se foi bem, peça exemplos do que funcionou, do que falhou e do que precisa melhorar.</li>
+<li><strong>Teste o conhecimento na prática.</strong> Conseguir explicar um conceito, aplicar um método e reconhecer quando ele não serve são sinais melhores do que apenas sentir familiaridade.</li>
+<li><strong>Procure evidências contrárias.</strong> Antes de defender uma conclusão, tente identificar o que poderia mostrar que ela está errada.</li>
+<li><strong>Reconheça o que ainda não sabe.</strong> Dizer “não sei” é uma forma de delimitar o problema e abrir espaço para aprender.</li>
+<li><strong>Valorize profundidade, não apenas eloquência.</strong> Uma resposta bem articulada não substitui argumento, método e evidência.</li>
+</ol>
+<h2 id="aprender-tambem-e-revisar-a-propria-percepcao">Aprender também é revisar a própria percepção</h2>
+<p>A confiança é uma informação sobre como nos sentimos diante de uma tarefa. Não é, por si só, uma medida de competência.</p>
+<p>Quanto mais aprendemos, mais percebemos que um tema pode ter exceções, contextos e limites. Isso não significa que precisamos viver inseguros. Significa que uma confiança bem calibrada deve acompanhar evidências, prática e feedback.</p>
+<p><strong>O objetivo não é falar com menos confiança. É fazer com que a confiança esteja mais próxima do que realmente sabemos.</strong></p>
+
+          <div class="mt-12 pt-6 border-t border-[#d0d7de] flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Vieses</span> <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Psicologia</span> <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Aprendizado</span> <span class="px-2.5 py-1 text-xs rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#656d76]">#Carreira</span> 
+          </div>
+        </article>
+
+        <aside class="hidden lg:block lg:col-span-4">
+          
+          <div class="p-5 rounded-2xl bg-white border border-[#d0d7de] text-center shadow-xs">
+            <h3 class="font-bold text-sm text-[#1f2328] mb-1">Marcos Aurélio</h3>
+            <p class="text-xs text-[#656d76] mb-4 leading-relaxed">
+              Compartilho análises e reflexões sobre dados, analytics, produtos e inteligência artificial.
+            </p>
+            <a href="https://www.linkedin.com/in/marcos-a-m-m" target="_blank" rel="noopener noreferrer" class="btn-tactile inline-flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-[#11376e] text-white text-xs font-semibold hover:bg-[#184a91] transition-all">
+              <i data-lucide="linkedin" class="w-4 h-4"></i> Me acompanhe no LinkedIn
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Artigos Relacionados -->
+      
+      <section class="mt-20 pt-12 border-t border-[#d0d7de]">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-xl font-bold text-[#1f2328]">Artigos Relacionados</h2>
+          <a href="/blog" class="text-xs font-semibold text-[#11376e] hover:underline flex items-center gap-1">
+            Ver todos <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+        <a href="/blog/media-mediana-e-moda-por-que-a-media-nem-sempre-conta-a-historia-toda" class="glass rounded-2xl p-5 border border-[#d0d7de] hover:border-[#11376e]/50 hover:shadow-md transition-all group flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <span class="badge badge-blue text-[11px]">Business Analytics</span>
+              <span class="text-xs text-[#656d76]">8 min</span>
+            </div>
+            <h3 class="text-base font-bold text-[#1f2328] group-hover:text-[#11376e] transition-colors line-clamp-2 mb-2 leading-snug">
+              Média, mediana e moda: por que a média nem sempre conta a história toda?
+            </h3>
+            <p class="text-xs text-[#656d76] line-clamp-2 leading-relaxed">
+              Uma nota 5,0 é sempre melhor que uma 4,8? Entenda como média, mediana e moda ajudam a interpretar dados e tomar decisões melhores.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-[#11376e] inline-flex items-center gap-1 mt-4">
+            Ler artigo <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+          </span>
+        </a>
+        
+        </div>
+      </section>
+      
+
+    </div>
+  </main>
+
+  <!-- Footer Institucional -->
+  <footer class="bg-[#0b1e3a] text-white py-12 px-5 sm:px-8 border-t border-[#1e293b]">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <a href="/" class="flex items-center group" aria-label="Marcos Data Product">
+        <img src="/assets/img/logo-escura.webp" alt="Marcos Data Product" class="h-8 w-auto object-contain transition-opacity group-hover:opacity-90" width="180" height="40" />
+      </a>
+      <div class="flex items-center gap-6 text-sm text-[#94a3b8]">
+        <a href="/" class="hover:text-white transition-colors">Home</a>
+        <a href="/blog" class="hover:text-white transition-colors">Blog</a>
+        <a href="/projetos" class="hover:text-white transition-colors">Projetos</a>
+        <a href="/biblioteca" class="hover:text-white transition-colors">Biblioteca</a>
+        <a href="/sobre" class="hover:text-white transition-colors">Sobre</a>
+      </div>
+      <div class="flex items-center gap-3 text-[#94a3b8]">
+        <a href="https://www.linkedin.com/in/marcos-a-m-m" target="_blank" rel="noopener noreferrer" class="p-2 hover:text-white transition-colors" aria-label="LinkedIn">
+          <i data-lucide="linkedin" class="w-5 h-5"></i>
+        </a>
+        <a href="https://www.instagram.com/marcos.dataproduct/" target="_blank" rel="noopener noreferrer" class="p-2 hover:text-white transition-colors" aria-label="Instagram">
+          <i data-lucide="instagram" class="w-5 h-5"></i>
+        </a>
+        <a href="https://github.com/marcos-a-m-91" target="_blank" rel="noopener noreferrer" class="p-2 hover:text-white transition-colors" aria-label="GitHub">
+          <i data-lucide="github" class="w-5 h-5"></i>
+        </a>
+        <a href="mailto:marcos.a.m@live.com" class="p-2 hover:text-white transition-colors" aria-label="E-mail">
+          <i data-lucide="mail" class="w-5 h-5"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div id="search-modal"
+    class="fixed inset-0 z-[100] bg-black/50 backdrop-blur-sm hidden items-start justify-center p-4 sm:p-6 pt-20 transition-all opacity-0">
+    <div
+      class="bg-white rounded-2xl max-w-xl w-full border border-[#d0d7de] shadow-2xl overflow-hidden transform scale-95 transition-transform"
+      id="search-modal-container">
+      <div class="p-4 border-b border-[#d0d7de] flex items-center gap-3">
+        <i data-lucide="search" class="w-5 h-5 text-[#11376e]"></i>
+        <input type="text" id="site-search-input" placeholder="Buscar artigos, projetos, livros..."
+          class="w-full text-sm outline-none text-[#1f2328] placeholder-[#8c959f]" autofocus />
+        <button id="search-modal-close" class="p-1 rounded-lg text-[#656d76] hover:text-[#11376e] hover:bg-[#f6f8fa] cursor-pointer" aria-label="Fechar busca">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-4 max-h-[60vh] overflow-y-auto space-y-2" id="search-results">
+        <div class="text-[11px] font-bold text-[#656d76] uppercase tracking-wider mb-2">Sugestões de navegação</div>
+        <a href="/blog" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#f6f8fa] transition-colors group">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-[#11376e] text-white flex items-center justify-center text-xs"><i data-lucide="newspaper" class="w-3.5 h-3.5"></i></span>
+            <div>
+              <div class="text-xs font-semibold text-[#1f2328] group-hover:text-[#11376e]">Blog de Analytics e Dados</div>
+              <div class="text-[10px] text-[#656d76]">Artigos e análises técnicas</div>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-[#8c959f] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+        <a href="/projetos" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#f6f8fa] transition-colors group">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-[#11376e] text-white flex items-center justify-center text-xs"><i data-lucide="layers" class="w-3.5 h-3.5"></i></span>
+            <div>
+              <div class="text-xs font-semibold text-[#1f2328] group-hover:text-[#11376e]">Projetos e Casos Reais</div>
+              <div class="text-[10px] text-[#656d76]">Portfólio prático de soluções</div>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-[#8c959f] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+        <a href="/biblioteca" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#f6f8fa] transition-colors group">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-[#11376e] text-white flex items-center justify-center text-xs"><i data-lucide="book-open" class="w-3.5 h-3.5"></i></span>
+            <div>
+              <div class="text-xs font-semibold text-[#1f2328] group-hover:text-[#11376e]">Biblioteca Recomendada</div>
+              <div class="text-[10px] text-[#656d76]">Curadoria de livros e referências</div>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-[#8c959f] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+        <a href="/sobre" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-[#f6f8fa] transition-colors group">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-[#11376e] text-white flex items-center justify-center text-xs"><i data-lucide="user" class="w-3.5 h-3.5"></i></span>
+            <div>
+              <div class="text-xs font-semibold text-[#1f2328] group-hover:text-[#11376e]">Sobre Marcos Aurélio</div>
+              <div class="text-[10px] text-[#656d76]">Trajetória, experiências e stack</div>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-[#8c959f] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
